@@ -387,8 +387,9 @@
 <rect x="848.0" y="126" width="12" height="12" rx="2.5" fill="#0f5a2c"/>
 <rect x="848.0" y="141" width="12" height="12" rx="2.5" fill="#1b8f43"/>
 <rect x="848.0" y="156" width="12" height="12" rx="2.5" fill="#0f5a2c"/>
-<rect x="848.0" y="171" width="12" height="12" rx="2.5" fill="#122018"/>
-<text x="68.0" y="221" font-size="11" fill="#e6edf3" font-weight="bold" text-anchor="start" >205 contributions in the last year</text>
+<rect x="848.0" y="171" width="12" height="12" rx="2.5" fill="#0f5a2c"/>
+<rect x="848.0" y="186" width="12" height="12" rx="2.5" fill="#122018"/>
+<text x="68.0" y="221" font-size="11" fill="#e6edf3" font-weight="bold" text-anchor="start" >206 contributions in the last year</text>
 <text x="450.0" y="272" font-size="18" fill="#e6edf3" font-weight="bold" text-anchor="middle" >abhijit@github ~ $ whoami</text>
 <rect x="40.5" y="296.5" width="399" height="409" rx="8" fill="#0d1117" stroke="#1f2630"/>
 <circle cx="56" cy="312" r="3.5" fill="#ff5f56" opacity="0.85"/>
@@ -439,23 +440,23 @@
 <text x="658.0" y="315" font-size="9.5" fill="#7d8590" font-weight="normal" text-anchor="middle" >stats.json</text>
 <rect x="470.5" y="330.5" width="183.0" height="65" rx="6" fill="#10151c" stroke="#1f2630"/>
 <text x="482.0" y="348" font-size="9.5" fill="#7d8590" font-weight="normal" text-anchor="start" >$ current streak</text>
-<text x="482.0" y="375" font-size="26" fill="#3fdc66" font-weight="bold" text-anchor="start" >10</text>
+<text x="482.0" y="375" font-size="26" fill="#3fdc66" font-weight="bold" text-anchor="start" >11</text>
 <text x="519.2" y="375" font-size="10.5" fill="#7d8590" font-weight="normal" text-anchor="start" >days</text>
-<text x="482.0" y="389" font-size="9" fill="#7d8590" font-weight="normal" text-anchor="start" >Nov 24 - Dec 3</text>
+<text x="482.0" y="389" font-size="9" fill="#7d8590" font-weight="normal" text-anchor="start" >Nov 24 - Dec 4</text>
 <rect x="662.5" y="330.5" width="183.0" height="65" rx="6" fill="#10151c" stroke="#1f2630"/>
 <text x="674.0" y="348" font-size="9.5" fill="#7d8590" font-weight="normal" text-anchor="start" >$ longest streak</text>
-<text x="674.0" y="375" font-size="26" fill="#e6edf3" font-weight="bold" text-anchor="start" >10</text>
+<text x="674.0" y="375" font-size="26" fill="#e6edf3" font-weight="bold" text-anchor="start" >11</text>
 <text x="711.2" y="375" font-size="10.5" fill="#7d8590" font-weight="normal" text-anchor="start" >days</text>
-<text x="674.0" y="389" font-size="9" fill="#7d8590" font-weight="normal" text-anchor="start" >Nov 24 - Dec 3</text>
+<text x="674.0" y="389" font-size="9" fill="#7d8590" font-weight="normal" text-anchor="start" >Nov 24 - Dec 4</text>
 <rect x="470.5" y="404.5" width="183.0" height="65" rx="6" fill="#10151c" stroke="#1f2630"/>
 <text x="482.0" y="422" font-size="9.5" fill="#7d8590" font-weight="normal" text-anchor="start" >$ contributions</text>
-<text x="482.0" y="449" font-size="26" fill="#e6edf3" font-weight="bold" text-anchor="start" >205</text>
+<text x="482.0" y="449" font-size="26" fill="#e6edf3" font-weight="bold" text-anchor="start" >206</text>
 <text x="482.0" y="463" font-size="9" fill="#7d8590" font-weight="normal" text-anchor="start" >in the last year</text>
 <rect x="662.5" y="404.5" width="183.0" height="65" rx="6" fill="#10151c" stroke="#1f2630"/>
 <text x="674.0" y="422" font-size="9.5" fill="#7d8590" font-weight="normal" text-anchor="start" >$ active days</text>
-<text x="674.0" y="449" font-size="26" fill="#e6edf3" font-weight="bold" text-anchor="start" >64</text>
-<text x="711.2" y="449" font-size="10.5" fill="#7d8590" font-weight="normal" text-anchor="start" >/ 370</text>
-<text x="674.0" y="463" font-size="9" fill="#7d8590" font-weight="normal" text-anchor="start" >17% of the year</text>
+<text x="674.0" y="449" font-size="26" fill="#e6edf3" font-weight="bold" text-anchor="start" >65</text>
+<text x="711.2" y="449" font-size="10.5" fill="#7d8590" font-weight="normal" text-anchor="start" >/ 371</text>
+<text x="674.0" y="463" font-size="9" fill="#7d8590" font-weight="normal" text-anchor="start" >18% of the year</text>
 <rect x="470.5" y="478.5" width="183.0" height="65" rx="6" fill="#10151c" stroke="#1f2630"/>
 <text x="482.0" y="496" font-size="9.5" fill="#7d8590" font-weight="normal" text-anchor="start" >$ best day</text>
 <text x="482.0" y="523" font-size="26" fill="#e6edf3" font-weight="bold" text-anchor="start" >26</text>
@@ -489,7 +490,7 @@
 <rect x="781.2" y="602.0" width="17.6" height="64.0" rx="1.5" fill="#8dffa8"/>
 <text x="790.0" y="682" font-size="9" fill="#7d8590" font-weight="normal" text-anchor="middle" >N</text>
 <text x="790.0" y="596.0" font-size="9" fill="#e6edf3" font-weight="normal" text-anchor="middle" >108</text>
-<rect x="810.5" y="657.1" width="17.6" height="8.9" rx="1.5" fill="#3fdc66"/>
+<rect x="810.5" y="656.5" width="17.6" height="9.5" rx="1.5" fill="#3fdc66"/>
 <text x="819.3" y="682" font-size="9" fill="#7d8590" font-weight="normal" text-anchor="middle" >D</text>
 <rect x="40.5" y="722.5" width="819" height="167" rx="8" fill="#0d1117" stroke="#1f2630"/>
 <circle cx="56" cy="738" r="3.5" fill="#ff5f56" opacity="0.85"/>
